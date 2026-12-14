@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T02:43:26Z",
+  "generated": "2026-12-14T00:20:20Z",
   "image": "effectcraft",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.26.0",
       "arch": "aarch64",
-      "generated": "2026-12-11T02:42:28Z",
+      "generated": "2026-12-14T00:19:22Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
