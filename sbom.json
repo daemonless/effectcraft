@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T23:36:19Z",
+  "generated": "2026-12-15T16:03:41Z",
   "image": "effectcraft",
   "tags": {
     "latest-amd64": {
       "app_version": "0.26.0",
       "arch": "amd64",
-      "generated": "2026-12-13T23:35:41Z",
+      "generated": "2026-12-15T16:03:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.8_6,3"
+            "version": "1.30.9_1,3"
           },
           {
             "licenses": [
